@@ -9,7 +9,7 @@ Networking · CCNA certified · Java / Spring Boot background · Itapema, SC –
 - English: Fluent
 
 ## Featured projects
-- **[Area Zero](https://github.com/undergroundr97/area-zero-networking)** – free CCNA 200-301 study platform: questions, practice exams, in-browser labs · [area0.dev](https://area0.dev)
+- **[Area Zero](https://area0.dev)** – free CCNA 200-301 study platform: questions, practice exams, in-browser labs
 - **[networking-labs](https://github.com/undergroundr97/networking-labs)** – hands-on labs: VLANs, STP, OSPF, ACLs, NAT, wireless
 - **[CalculadoraStarForceMaple](https://github.com/undergroundr97/CalculadoraStarForceMaple)** – personal Java project
 
