@@ -4,9 +4,9 @@ Networking · CCNA certified · Java / Spring Boot background · Itapema, SC –
 <a href="https://www.credly.com/badges/f1c55863-e34a-4157-8ee2-5d6e9a188c71"><img src="https://img.shields.io/badge/Cisco-CCNA%20Certified-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA Certified"></a>
 
 - Cisco CCNA 200-301
-- Software Engineering student @ UNOPAR (2027)
+- Software Engineering student
 - Java / Spring Boot developer – REST APIs, microservices, PostgreSQL
-- English: Fluent
+- English/Portuguese
 
 ## Featured projects
 - **[Area Zero](https://area0.dev)** – free CCNA 200-301 study platform: questions, practice exams, in-browser labs
