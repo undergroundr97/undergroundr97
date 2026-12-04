@@ -11,7 +11,6 @@ Networking · CCNA certified · Java / Spring Boot background · Itapema, SC –
 ## Featured projects
 - **[Area Zero](https://github.com/undergroundr97/area-zero-networking)** – free CCNA 200-301 study platform: questions, practice exams, in-browser labs
 - **[networking-labs](https://github.com/undergroundr97/networking-labs)** – hands-on labs: VLANs, STP, OSPF, ACLs, NAT, wireless
-- **HAVK** – AI content research & script platform · Java, Spring Boot, PostgreSQL, Angular · team lead · [havk.com.br](https://www.havk.com.br)
 - **[CalculadoraStarForceMaple](https://github.com/undergroundr97/CalculadoraStarForceMaple)** – personal Java project
 
 ## Skills
